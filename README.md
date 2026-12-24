@@ -9,12 +9,14 @@ Tekinify Studios bağımsız oyun stüdyosunun web sitesi: https://tekinify.gith
 | `index.html`, `assets/` | Tekinify ana sayfası (TR/EN, oyunlar, öne çıkan oyun, iletişim) |
 | `cv/` | Ahmet Tekin'in CV sitesi: https://tekinify.github.io/cv/ |
 | `gariplig/gizlilik.html` | Garip Lig gizlilik politikası: https://tekinify.github.io/gariplig/gizlilik.html |
+| `kapiss/` | KapiSS sayfası, gizlilik, koşullar ve hesap silme: https://tekinify.github.io/kapiss/ |
 | `app-ads.txt` | AdMob reklam doğrulama dosyası. **Silme ve taşıma; Google Play'deki geliştirici web sitesi adresinin kökünde durmalı.** |
 
 ## Ana sayfayı düzenleme
 
 - Metinler `index.html` içinde. Her metnin Türkçesi `data-tr`, İngilizcesi `data-en` ile işaretli.
 - Yeni oyun eklemek için "Oyunlar" bölümündeki `<article class="card ...">` bloklarından birini kopyala ve bilgileri değiştir. Görselleri `assets/img/games/` klasörüne koy (`oyun-icon.webp` ve dikey ekran görüntüleri `oyun-1.webp`, `oyun-2.webp`, `oyun-3.webp`).
+- Oyun olmayan uygulamalar "Uygulama" bölümünde (`#app`, şimdilik KapiSS). KapiSS App Store'da çıkınca oraya ikinci düğmeyi ekle.
 - Puan ve indirme sayıları elle yazıldı (Ekim 2026 itibarıyla). Google Play'de değiştikçe güncelle.
 - Giriş bölümündeki telefonda dönen ekran görüntüleri `phone-*.webp` dosyaları. Sırası `assets/js/site.js` içindeki `ORDER` listesinde.
 

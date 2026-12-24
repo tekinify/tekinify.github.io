@@ -149,7 +149,7 @@ main, .footer { position: relative; z-index: 1; }
   background: rgba(14, 19, 37, 0.55);
   -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
 }
-.nav__links a { display: block; padding: 8px 14px; border-radius: 999px; color: var(--text-dim); font-size: 14px; font-weight: 500; transition: color 0.25s, background-color 0.25s; }
+.nav__links a { display: block; padding: 8px 14px; border-radius: 999px; color: var(--text-dim); font-size: 14px; font-weight: 500; white-space: nowrap; transition: color 0.25s, background-color 0.25s; }
 .nav__links a:hover { color: var(--text); }
 .nav__links a.is-active { color: var(--text); background: rgba(255, 255, 255, 0.09); }
 .nav__actions { display: flex; align-items: center; gap: 10px; }
@@ -373,6 +373,23 @@ html[data-lang="en"] .lang-toggle [data-opt="en"] { background: var(--text); col
 .link-muted { color: var(--text-mute); font-size: 14px; border-bottom: 1px solid transparent; transition: color 0.3s, border-color 0.3s; }
 .link-muted:hover { color: var(--text); border-color: currentColor; }
 
+/* ---------- Uygulama (KapiSS) ---------- */
+.feature--app {
+  background:
+    radial-gradient(640px 340px at 0% 0%, rgba(139, 92, 246, 0.3), transparent 62%),
+    radial-gradient(520px 320px at 100% 100%, rgba(255, 138, 31, 0.14), transparent 60%),
+    var(--panel);
+}
+.app-shots { display: flex; align-items: center; justify-content: center; gap: clamp(8px, 1.2vw, 16px); padding: clamp(14px, 2vw, 26px) clamp(6px, 1vw, 14px); }
+.app-shots img { width: 31%; height: auto; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: clamp(10px, 1.4vw, 18px); box-shadow: 0 22px 46px -16px rgba(0, 0, 0, 0.85); transition: transform 0.7s var(--ease); }
+.app-shots img:nth-child(1) { transform: translateY(10px) rotate(-4deg); }
+.app-shots img:nth-child(2) { position: relative; z-index: 1; transform: scale(1.06); }
+.app-shots img:nth-child(3) { transform: translateY(10px) rotate(4deg); }
+.app-shots:hover img:nth-child(1) { transform: translate(-4px, 4px) rotate(-6deg); }
+.app-shots:hover img:nth-child(2) { transform: translateY(-6px) scale(1.08); }
+.app-shots:hover img:nth-child(3) { transform: translate(4px, 4px) rotate(6deg); }
+.feature__note { color: var(--text-mute); font-size: 13px; line-height: 1.5; }
+
 /* ---------- Oyun kartları ---------- */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .card {
@@ -528,6 +545,11 @@ html[data-lang="en"] .lang-toggle [data-opt="en"] { background: var(--text); col
   .values { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* Altı bağlantılı menü bu genişlikte logoyu sıkıştırmasın */
+@media (max-width: 1050px) {
+  .nav__cta { display: none; }
+}
+
 @media (max-width: 900px) {
   .nav__burger { display: flex; }
   .nav__cta { display: none; }
@@ -548,6 +570,7 @@ html[data-lang="en"] .lang-toggle [data-opt="en"] { background: var(--text); col
   .nav-open .nav__links li:nth-child(3) a { transition-delay: 0.08s; }
   .nav-open .nav__links li:nth-child(4) a { transition-delay: 0.12s; }
   .nav-open .nav__links li:nth-child(5) a { transition-delay: 0.16s; }
+  .nav-open .nav__links li:nth-child(6) a { transition-delay: 0.2s; }
   .nav-open, .nav-open body { overflow: hidden; }
   .nav-open .nav::before { opacity: 0; }
   .studio { grid-template-columns: minmax(0, 1fr); text-align: left; }
